@@ -1,0 +1,21 @@
+
+name: PBMobileVVIP
+
+options:
+  bundleIdPrefix: com.renat
+
+targets:
+  PBMobileVVIP:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - Sources/PBMobileVVIP
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.renat.pbmobilevvip
+        PRODUCT_NAME: pbmobilevvip
+        INFOPLIST_KEY_CFBundleDisplayName: pbmobilevvip
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
